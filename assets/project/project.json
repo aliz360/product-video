@@ -1,0 +1,6 @@
+{
+  "baseUrl": "__BASE_URL__",
+  "accent": "#2563eb",
+  "dismiss": ["Got it"],
+  "hide": []
+}
