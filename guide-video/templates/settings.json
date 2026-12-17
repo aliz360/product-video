@@ -1,0 +1,18 @@
+{
+  "name": "Z360 for <client or use case>",
+  "slug": "<file-name-for-the-video>",
+  "option": "A",
+  "client": { "name": "", "website": "", "timezone": "America/Chicago" },
+  "app": {
+    "base": "http://proxy",
+    "front": "z360-daytona",
+    "login": "z360",
+    "login_env": "<path to the demo login file: Z360_EMAIL / Z360_PASSWORD>",
+    "seed_cmd": "bash {skill}/z360/sandbox.sh seed {file}"
+  },
+  "browser": { "zoom": 1.5, "timezone": "America/Chicago", "dismiss": ["Got it"] },
+  "voice": { "provider": "cartesia", "voice_id": "", "voice_name": "", "model": "sonic-3.6" },
+  "corner": { "type": "image", "image": "assets/zeke-presenting.png" },
+  "brand": { "from": [143, 205, 240], "to": [110, 150, 245], "text": "#456D90", "accent": "#1FADD3", "dark": "#0F2747", "backdrop": "backdrop-clean.png" },
+  "music": true
+}

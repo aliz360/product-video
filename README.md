@@ -43,3 +43,11 @@ Everything is free and runs on your computer, with no account or key.
 MIT. The sounds in `assets/sfx` are from [Pixabay](https://pixabay.com/sound-effects/), under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/). The default music is downloaded from
 [Mixkit](https://mixkit.co/free-stock-music/), under the Mixkit Free License.
+
+## guide-video (Z360)
+
+[`guide-video/`](guide-video/) is a second skill, made for Z360. It makes Loom-style Z360 videos: either a pitch
+to one client (from their website) or a general use-case guide. It uses a cloned Cartesia voice, an optional
+HeyGen talking avatar in the corner, a hidden browser to record a Z360 demo workspace, and Cap's command line
+to edit. To use it, copy the folder to `~/.claude/skills/guide-video` and ask Claude Code to "make a guide video".
+See [guide-video/SKILL.md](guide-video/SKILL.md).
