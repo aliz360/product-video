@@ -1,0 +1,1 @@
+{ "name": "guide-video-scripts", "private": true, "type": "commonjs", "dependencies": { "playwright": "^1.66.0" } }

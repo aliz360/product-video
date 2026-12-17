@@ -1,0 +1,13 @@
+{
+  "order": ["hook", { "scene": "booking", "corner": "left" }],
+  "crossfade": 0.3,
+  "trim": {},
+  "cut": {},
+  "zooms": [
+    { "scene": "booking", "from": "panel", "to": "answered", "amount": 1.6, "x": 0.8, "y": 0.6 }
+  ],
+  "labels": [
+    { "scene": "booking", "text": "Inbox", "at": 0.4 }
+  ],
+  "end": { "lines": ["l99"], "title": "", "sub": "", "hold": 2.4 }
+}
